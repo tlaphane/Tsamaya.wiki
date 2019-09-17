@@ -1,16 +1,3 @@
-TSAMAYA App
-
-The Tsamaya App provides ease and convenience  for  taxi users to be able to get information on their portable android devices. The provides a number of features that help make taxi trips less tedious and easier to use.
-
-For Sprint Two the Tsamaya Android App will provide the following functionality and features:
-
-A user can now register to use the App.
-
-A user can now be able to log in out  of the app.
-
-A user can now Search for destination they want to go to and get the nearest taxi ranks to get to the destination.
-
-A user can now view the taxi fees of the destination provided.
 The back-end :
 
 Database:
